@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Trésor du Gourmendisme</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="entete">
+        <a href="#accueil" class="logo">
+            <span class="logo-symbole">T</span>
+            <span>
+                <strong>LE TRÉSOR</strong>
+                <small>DU GOURMENDISME</small>
+            </span>
+        </a>
+
+        <nav class="navigateur">
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Menu</a>
+            <a href="#reservation">Réservation</a>
+            <a href="#commande">Commande</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+        <button class="menu-mobile" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section id="accueil" class="accueil">
+            <p class="slogan">SAVEURS • TRADITION • EXCELLENCE</p>
+
+            <h1>Le goût de <span>l'exception</span>!</h1>
+
+            <p class="description">
+                Découvrez les richesses de la gastronomie ivoirienne
+                dans une expérience unique.
+            </p>
+
+            <a href="#menu" class="bouton">
+                DÉCOUVRIR NOTRE MENU
+            </a>
+        </section>
+
+        <!-- MENU DES PLATS -->
+        <section id="menu" class="menu">
+            <p class="slogan">NOTRE CARTE</p>
+            <h2>Nos spécialités</h2>
+
+            <p class="description">
+                Découvrez les saveurs authentiques de la cuisine ivoirienne.
+            </p>
+
+            <div class="filtres-menu" aria-label="Filtrer les plats">
+                <button type="button" class="filtre actif" data-filtre="tous">Tous</button>
+                <button type="button" class="filtre" data-filtre="poisson">Poissons</button>
+                <button type="button" class="filtre" data-filtre="viande">Viandes</button>
+                <button type="button" class="filtre" data-filtre="accompagnement">Accompagnements</button>
+                <button type="button" class="filtre" data-filtre="autre">Autres</button>
+            </div>
+
+            <div class="plats">
+
+                <article class="plat">
+                    <img src="image/garba.jpg"
+                         alt="Attiéké garba avec poisson">
+                    <div class="plat-contenu">
+                        <h3>Attiéké-poisson ton</h3>
+                        <p>Un classique de la cuisine ivoirienne.</p>
+                        <p class="prix">3500f</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/bananes.jpg"
+                         alt="Alloco, bananes plantains frites">
+                    <div class="plat-contenu">
+                        <h3>Bananes précuit</h3>
+                        <p>Des bananes plantains dorées et savoureuses.</p>
+                        <p class="prix">2000f</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/kédjénou de poulet.jpg"
+                         alt="Poulet kédjénou">
+                    <div class="plat-contenu">
+                        <h3>Kédjénou de poulet</h3>
+                        <p>Un plat traditionnel riche en saveurs.</p>
+                        <p class="prix">4500f</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/poisson braisé.jpg"
+                         alt="poisson braisé">
+                    <div class="plat-contenu">
+                        <h3>Attiéké poisson braisé</h3>
+                        <p>Des poisson très savoureuses.</p>
+                        <p class="prix">2500f</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/apf.jpg"
+                         alt="Attiéké poisson frit">
+                    <div class="plat-contenu">
+                        <h3>Attiéké poisson frit</h3>
+                        <p>Attiéké accompagné de poisson frit.</p>
+                        <p class="prix">3500</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/kédjénou.jpg"
+                         alt="Kédjénou">
+                    <div class="plat-contenu">
+                        <h3>Kédjénou</h3>
+                        <p>Un plat traditionnel mijoté.</p>
+                        <p class="prix">4500</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/foufou.jpg" alt="Foufou">
+                    <div class="plat-contenu">
+                        <h3>Foufou</h3>
+                        <p>Un accompagnement traditionnel.</p>
+                        <p class="prix">3500f</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/sauce-Gnangnan.jpg" alt="Sauce gnangnan">
+                    <div class="plat-contenu">
+                        <h3>Sauce gnangnan</h3>
+                        <p>Sauce traditionnelle à base de gnangnan.</p>
+                        <p class="prix">5000</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/scargot.jpg" alt="Plat d'escargots">
+                    <div class="plat-contenu">
+                        <h3>Escargots</h3>
+                        <p>Escargots préparés à la façon du restaurant.</p>
+                        <p class="prix">3000</p>
+                    </div>
+                </article>
+
+                <article class="plat">
+                    <img src="image/tchèp.jpg" alt="Tchèp au poisson">
+                    <div class="plat-contenu">
+                        <h3>Tchèp</h3>
+                        <p>Riz cuisiné accompagné de poisson.</p>
+                        <p class="prix">4500 FCFA</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- RESERVATION -->
+        <section id="reservation" class="reservation">
+            <p class="slogan">VOTRE MOMENT PRIVILÉGIÉ</p>
+            <h2>Réservez votre table</h2>
+
+            <p class="description">
+                Préparez votre visite chez nous.
+            </p>
+
+            <form id="formReservation">
+                <label for="nomReservation">Votre nom</label>
+                <input type="text" id="nomReservation" required>
+
+                <label for="telReservation">Votre téléphone</label>
+                <input type="tel" id="telReservation" required>
+
+                <label for="dateReservation">Date de réservation</label>
+                <input type="date" id="dateReservation" required>
+
+                <label for="personnes">Nombre de personnes</label>
+                <select id="personnes" required>
+                    <option value="">Choisir</option>
+                    <option value="1 personne">1 personne</option>
+                    <option value="2 personnes">2 personnes</option>
+                    <option value="3 personnes">3 personnes</option>
+                    <option value="4 personnes">4 personnes</option>
+                    <option value="5 personnes ou plus">5 personnes ou plus</option>
+                </select>
+
+                <button type="submit" class="bouton">
+                    Préparer ma réservation
+                </button>
+            </form>
+        </section>
+
+        <!-- COMMANDE WHATSAPP -->
+        <section id="commande" class="commande">
+            <p class="slogan">COMMANDEZ EN QUELQUES CLICS</p>
+            <h2>Commandez vos plats</h2>
+
+            <p class="description">
+                Choisissez votre plat et préparez votre commande.
+            </p>
+
+            <form id="formCommande">
+                <label for="nomClient">Votre nom</label>
+                <input type="text" id="nomClient" required>
+
+                <label for="platChoisi">Choisissez votre plat</label>
+                <select id="platChoisi" required>
+                    <option value="">Sélectionner un plat</option>
+                    <option value="Attiéké-poisson">Attiéké-poisson</option>
+                    <option value="Alloco">Alloco</option>
+                    <option value="Kedjenou">Kedjenou</option>
+                    <option value="Brochettes">Brochettes</option>
+                </select>
+
+                <label for="quantite">Quantité</label>
+                <input type="number" id="quantite"
+                       min="1" value="1" required>
+
+                <label for="adresse">Lieu de livraison (facultatif)</label>
+                <input type="text" id="adresse">
+
+                <button type="submit" class="bouton">
+                    Continuer sur WhatsApp
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- CONTACTS -->
+    <footer id="contacts">
+        <div class="pied">
+
+            <div>
+                <h3>Le Trésor du Gourmendisme</h3>
+                <p>Saveurs d'Afrique, plaisir du goût.</p>
+            </div>
+
+            <div>
+                <h3>Nous contacter</h3>
+                <p>Téléphone : 0170011157</p>
+                <p>WhatsApp : @inzaabdoullatif.kone</p>
+                <p>Adresse : quartié sopime</p>
+            </div>
+
+            <div>
+                <h3>Nos horaires</h3>
+                <p>Jours et horaires :24h/24h du lundi au lundi</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © <span id="annee"></span>
+            Le Trésor du Gourmendisme. Tous droits réservés.
+        </p>
+        
+        <a class="logo" href="#accueil" aria-label="Retour à l'accueil">
+            <img src="image/logo.jpg" alt="Logo du restaurant">
+        </a>
+    </footer>
+
+</body>
+</html>
